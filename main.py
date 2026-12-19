@@ -4,7 +4,7 @@ import plotly.express as px
 import json
 import os
 
-st.set_page_config(page_title="Frenzy", page_icon="💳", layout="wide")
+st.set_page_config(page_title="Franzy", page_icon="💳", layout="wide")
 
 category_file = "categories.json"
 
